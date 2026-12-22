@@ -173,6 +173,15 @@ const TABS = [
         ]
       },
       {
+        "key": "event",
+        "label": "Event",
+        "when": { "tag": "Motorbikes" },
+        "order": [
+          "State Round 2026",
+          "TrakDayz 20/12/2026"
+        ]
+      },
+      {
         "key": "loc",
         "label": "Where"
       },

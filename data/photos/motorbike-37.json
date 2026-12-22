@@ -1,0 +1,20 @@
+{
+  "src": "images/motorsport/motorbike-37.jpg",
+  "title": "Aprilia RSV4, Full Noise",
+  "cats": [
+    "motorsport"
+  ],
+  "ord": 124.19,
+  "extra": {
+    "tag": "Motorbikes",
+    "event": "TrakDayz 20/12/2026",
+    "loc": "Wanneroo Raceway, WA",
+    "year": "2026",
+    "wm": true,
+    "exif": {
+      "cam": "Sony A7R IVA",
+      "lens": "FE 200-600mm F5.6-6.3 G OSS",
+      "set": "388mm \u00b7 f/11 \u00b7 1/250s \u00b7 ISO 250"
+    }
+  }
+}

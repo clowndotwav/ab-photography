@@ -1,0 +1,20 @@
+{
+  "src": "images/motorsport/motorbike-19.jpg",
+  "title": "Pink and White, Mid-Corner",
+  "cats": [
+    "motorsport"
+  ],
+  "ord": 124.01,
+  "extra": {
+    "tag": "Motorbikes",
+    "event": "TrakDayz 20/12/2026",
+    "loc": "Wanneroo Raceway, WA",
+    "year": "2026",
+    "wm": true,
+    "exif": {
+      "cam": "Sony A7R IVA",
+      "lens": "FE 200-600mm F5.6-6.3 G OSS",
+      "set": "459mm \u00b7 f/11 \u00b7 1/160s \u00b7 ISO 50"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "src": "images/motorsport/motorbike-23.jpg",
+  "title": "Kawasaki #117, Freedom Wheels",
+  "cats": [
+    "motorsport"
+  ],
+  "ord": 124.05,
+  "extra": {
+    "tag": "Motorbikes",
+    "event": "TrakDayz 20/12/2026",
+    "loc": "Wanneroo Raceway, WA",
+    "year": "2026",
+    "wm": true,
+    "exif": {
+      "cam": "Sony A7R IVA",
+      "lens": "FE 200-600mm F5.6-6.3 G OSS",
+      "set": "485mm \u00b7 f/11 \u00b7 1/400s \u00b7 ISO 200"
+    }
+  }
+}

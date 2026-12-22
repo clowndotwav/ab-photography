@@ -1,0 +1,20 @@
+{
+  "src": "images/motorsport/motorbike-73.jpg",
+  "title": "Aprilia RSV4, Red Leathers",
+  "cats": [
+    "motorsport"
+  ],
+  "ord": 124.55,
+  "extra": {
+    "tag": "Motorbikes",
+    "event": "TrakDayz 20/12/2026",
+    "loc": "Wanneroo Raceway, WA",
+    "year": "2026",
+    "wm": true,
+    "exif": {
+      "cam": "Sony A7R IVA",
+      "lens": "FE 200-600mm F5.6-6.3 G OSS",
+      "set": "394mm \u00b7 f/9 \u00b7 1/250s \u00b7 ISO 50"
+    }
+  }
+}

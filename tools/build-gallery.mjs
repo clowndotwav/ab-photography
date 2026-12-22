@@ -28,7 +28,7 @@ const OUT    = join(ROOT, "data", "gallery.json");
 /* The flat key order gallery.json has always used. Keeping it stable
    means a rebuild shows up as no diff at all when nothing changed. */
 const ORDER = ["src", "title", "cats", "tag", "series", "comp", "team",
-               "driver", "track", "session", "loc", "year", "feat",
+               "driver", "track", "session", "event", "loc", "year", "feat",
                "alt", "wm", "exif"];
 
 function flatten(entry) {

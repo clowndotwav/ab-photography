@@ -215,6 +215,16 @@ collections:
               Trans Am, Super Utes, Radicals, Motorbikes, Sidecars.
               Architecture — Towers, Cityscape.
 
+          - name: event
+            label: Event / meeting
+            widget: string
+            required: false
+            hint: >-
+              Motorbikes only so far — "State Round 2026", "TrakDayz 20/12/2026".
+              Picking Motorbikes on the Motorsport tab reveals an Event row built
+              from this, so keep the spelling identical across a day's photos or
+              you'll get two chips for the one meeting.
+
           - { name: loc, label: Where, widget: string, required: false }
           - { name: year, label: Year, widget: string, required: false }
           - { name: alt, label: Alt text, widget: string, required: false,

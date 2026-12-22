@@ -1,0 +1,20 @@
+{
+  "src": "images/motorsport/motorbike-50.jpg",
+  "title": "Yamaha R1, Pink and White",
+  "cats": [
+    "motorsport"
+  ],
+  "ord": 124.32,
+  "extra": {
+    "tag": "Motorbikes",
+    "event": "TrakDayz 20/12/2026",
+    "loc": "Wanneroo Raceway, WA",
+    "year": "2026",
+    "wm": true,
+    "exif": {
+      "cam": "Sony A7R IVA",
+      "lens": "FE 200-600mm F5.6-6.3 G OSS",
+      "set": "335mm \u00b7 f/9 \u00b7 1/200s \u00b7 ISO 50"
+    }
+  }
+}

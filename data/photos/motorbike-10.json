@@ -7,13 +7,14 @@
   "ord": 10,
   "extra": {
     "tag": "Motorbikes",
+    "event": "State Round 2026",
     "loc": "Wanneroo Raceway, WA",
     "year": "2026",
     "wm": true,
     "exif": {
       "cam": "Sony A7R IV",
       "lens": "FE 200-600mm f/5.6-6.3 G",
-      "set": "506mm · f/11 · 1/200s · ISO 100"
+      "set": "506mm \u00b7 f/11 \u00b7 1/200s \u00b7 ISO 100"
     }
   }
 }
