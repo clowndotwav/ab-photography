@@ -2,10 +2,12 @@
   "src": "images/motorsport/trophy-14.jpg",
   "title": "#63 in Green and White",
   "cats": [
-    "motorsport"
+    "f1"
   ],
-  "ord": 124.73,
+  "ord": 244.14,
   "f1": {
+    "series": "Malaysia Trophy",
+    "track": "Sepang",
     "session": "Race"
   },
   "extra": {

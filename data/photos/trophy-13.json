@@ -2,10 +2,12 @@
   "src": "images/motorsport/trophy-13.jpg",
   "title": "Four Into the Hairpin",
   "cats": [
-    "motorsport"
+    "f1"
   ],
-  "ord": 124.72,
+  "ord": 244.13,
   "f1": {
+    "series": "Malaysia Trophy",
+    "track": "Sepang",
     "session": "Race"
   },
   "extra": {

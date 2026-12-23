@@ -2,10 +2,12 @@
   "src": "images/motorsport/trophy-09.jpg",
   "title": "#68 Behind the Fence",
   "cats": [
-    "motorsport"
+    "f1"
   ],
-  "ord": 124.68,
+  "ord": 244.09,
   "f1": {
+    "series": "Malaysia Trophy",
+    "track": "Sepang",
     "session": "Race"
   },
   "extra": {

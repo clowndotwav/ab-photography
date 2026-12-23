@@ -2,10 +2,12 @@
   "src": "images/motorsport/trophy-16.jpg",
   "title": "Evans GP, #93",
   "cats": [
-    "motorsport"
+    "f1"
   ],
-  "ord": 124.75,
+  "ord": 244.16,
   "f1": {
+    "series": "Malaysia Trophy",
+    "track": "Sepang",
     "session": "Race"
   },
   "extra": {

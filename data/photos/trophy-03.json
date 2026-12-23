@@ -2,10 +2,12 @@
   "src": "images/motorsport/trophy-03.jpg",
   "title": "Across the Sweep",
   "cats": [
-    "motorsport"
+    "f1"
   ],
-  "ord": 124.62,
+  "ord": 244.03,
   "f1": {
+    "series": "Malaysia Trophy",
+    "track": "Sepang",
     "session": "Qualifying"
   },
   "extra": {

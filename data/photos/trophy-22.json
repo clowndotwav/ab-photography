@@ -2,10 +2,12 @@
   "src": "images/motorsport/trophy-22.jpg",
   "title": "Into the Gravel",
   "cats": [
-    "motorsport"
+    "f1"
   ],
-  "ord": 124.81,
+  "ord": 244.22,
   "f1": {
+    "series": "Malaysia Trophy",
+    "track": "Sepang",
     "session": "Race"
   },
   "extra": {

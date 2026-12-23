@@ -89,6 +89,7 @@ const TABS = [
           "F1",
           "F2",
           "F3",
+          "Malaysia Trophy",
           "Historic F1",
           "Safety Car",
           "Medical Car"
@@ -97,7 +98,7 @@ const TABS = [
       {
         "key": "team",
         "label": "Team",
-        "unless": { "series": ["F2", "F3"] },
+        "unless": { "series": ["F2", "F3", "Malaysia Trophy"] },
         "group": "car",
         "order": [
           "Ferrari",
@@ -116,7 +117,7 @@ const TABS = [
       {
         "key": "driver",
         "label": "Driver",
-        "unless": { "series": ["F2", "F3"] },
+        "unless": { "series": ["F2", "F3", "Malaysia Trophy"] },
         "group": "car",
         "always": true,
         "order": [
@@ -168,7 +169,6 @@ const TABS = [
           "Trans Am",
           "Super Utes",
           "Radicals",
-          "Malaysia Trophy",
           "Motorbikes",
           "Sidecars"
         ]

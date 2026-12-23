@@ -2,10 +2,12 @@
   "src": "images/motorsport/trophy-05.jpg",
   "title": "Ben Nguyen, Evans GP",
   "cats": [
-    "motorsport"
+    "f1"
   ],
-  "ord": 124.64,
+  "ord": 244.05,
   "f1": {
+    "series": "Malaysia Trophy",
+    "track": "Sepang",
     "session": "Race"
   },
   "extra": {

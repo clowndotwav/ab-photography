@@ -2,10 +2,12 @@
   "src": "images/motorsport/trophy-17.jpg",
   "title": "Red and Black at the Kerb",
   "cats": [
-    "motorsport"
+    "f1"
   ],
-  "ord": 124.76,
+  "ord": 244.17,
   "f1": {
+    "series": "Malaysia Trophy",
+    "track": "Sepang",
     "session": "Race"
   },
   "extra": {

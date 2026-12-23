@@ -2,10 +2,12 @@
   "src": "images/motorsport/trophy-26.jpg",
   "title": "The Pack, Through the Esses",
   "cats": [
-    "motorsport"
+    "f1"
   ],
-  "ord": 124.85,
+  "ord": 244.26,
   "f1": {
+    "series": "Malaysia Trophy",
+    "track": "Sepang",
     "session": "Race"
   },
   "extra": {

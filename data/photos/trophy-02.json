@@ -2,10 +2,12 @@
   "src": "images/motorsport/trophy-02.jpg",
   "title": "Alone Into the Corner",
   "cats": [
-    "motorsport"
+    "f1"
   ],
-  "ord": 124.61,
+  "ord": 244.02,
   "f1": {
+    "series": "Malaysia Trophy",
+    "track": "Sepang",
     "session": "Qualifying"
   },
   "extra": {

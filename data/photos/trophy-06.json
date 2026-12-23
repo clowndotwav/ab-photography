@@ -2,10 +2,12 @@
   "src": "images/motorsport/trophy-06.jpg",
   "title": "Rafael Vaessen, Close",
   "cats": [
-    "motorsport"
+    "f1"
   ],
-  "ord": 124.65,
+  "ord": 244.06,
   "f1": {
+    "series": "Malaysia Trophy",
+    "track": "Sepang",
     "session": "Race"
   },
   "extra": {

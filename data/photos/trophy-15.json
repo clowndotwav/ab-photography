@@ -2,10 +2,12 @@
   "src": "images/motorsport/trophy-15.jpg",
   "title": "Three Wide at the Apex",
   "cats": [
-    "motorsport"
+    "f1"
   ],
-  "ord": 124.74,
+  "ord": 244.15,
   "f1": {
+    "series": "Malaysia Trophy",
+    "track": "Sepang",
     "session": "Race"
   },
   "extra": {

@@ -2,10 +2,12 @@
   "src": "images/motorsport/trophy-19.jpg",
   "title": "Dark Blue, Clean Line",
   "cats": [
-    "motorsport"
+    "f1"
   ],
-  "ord": 124.78,
+  "ord": 244.19,
   "f1": {
+    "series": "Malaysia Trophy",
+    "track": "Sepang",
     "session": "Race"
   },
   "extra": {

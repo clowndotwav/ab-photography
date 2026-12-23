@@ -2,10 +2,12 @@
   "src": "images/motorsport/trophy-18.jpg",
   "title": "M. Manson, Mansons Blue",
   "cats": [
-    "motorsport"
+    "f1"
   ],
-  "ord": 124.77,
+  "ord": 244.18,
   "f1": {
+    "series": "Malaysia Trophy",
+    "track": "Sepang",
     "session": "Race"
   },
   "extra": {

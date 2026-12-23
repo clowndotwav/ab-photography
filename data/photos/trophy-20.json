@@ -2,10 +2,12 @@
   "src": "images/motorsport/trophy-20.jpg",
   "title": "#25 in White and Orange",
   "cats": [
-    "motorsport"
+    "f1"
   ],
-  "ord": 124.79,
+  "ord": 244.2,
   "f1": {
+    "series": "Malaysia Trophy",
+    "track": "Sepang",
     "session": "Race"
   },
   "extra": {

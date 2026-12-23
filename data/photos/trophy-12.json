@@ -2,10 +2,12 @@
   "src": "images/motorsport/trophy-12.jpg",
   "title": "The Pack Past the Grandstand",
   "cats": [
-    "motorsport"
+    "f1"
   ],
-  "ord": 124.71,
+  "ord": 244.12,
   "f1": {
+    "series": "Malaysia Trophy",
+    "track": "Sepang",
     "session": "Race"
   },
   "extra": {

@@ -2,10 +2,12 @@
   "src": "images/motorsport/trophy-11.jpg",
   "title": "Green Leads Orange",
   "cats": [
-    "motorsport"
+    "f1"
   ],
-  "ord": 124.7,
+  "ord": 244.11,
   "f1": {
+    "series": "Malaysia Trophy",
+    "track": "Sepang",
     "session": "Race"
   },
   "extra": {

@@ -2,10 +2,12 @@
   "src": "images/motorsport/trophy-21.jpg",
   "title": "#17 Along the Kerb",
   "cats": [
-    "motorsport"
+    "f1"
   ],
-  "ord": 124.8,
+  "ord": 244.21,
   "f1": {
+    "series": "Malaysia Trophy",
+    "track": "Sepang",
     "session": "Race"
   },
   "extra": {
