@@ -1,0 +1,22 @@
+{
+  "src": "images/motorsport/trophy-02.jpg",
+  "title": "Alone Into the Corner",
+  "cats": [
+    "motorsport"
+  ],
+  "ord": 124.61,
+  "f1": {
+    "session": "Qualifying"
+  },
+  "extra": {
+    "tag": "Malaysia Trophy",
+    "loc": "Sepang, Malaysia",
+    "year": "2026",
+    "wm": true,
+    "exif": {
+      "cam": "Sony A7R IVA",
+      "lens": "FE 70-200mm F4 G OSS",
+      "set": "200mm \u00b7 f/11 \u00b7 1/250s \u00b7 ISO 100"
+    }
+  }
+}

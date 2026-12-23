@@ -168,6 +168,7 @@ const TABS = [
           "Trans Am",
           "Super Utes",
           "Radicals",
+          "Malaysia Trophy",
           "Motorbikes",
           "Sidecars"
         ]
