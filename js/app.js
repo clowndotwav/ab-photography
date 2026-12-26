@@ -497,6 +497,14 @@
             '<path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>' +
           "</span>" +
           placeholder(p) +
+          // A real <img> in the document, not a detached new Image(): only an
+          // element the browser can see on the page is eligible for lazy
+          // loading, and lazy loading is the whole point -- a tab used to pull
+          // every photo on it at once (Motorsport was 118 files, 42MB).
+          (p.src
+            ? '<img class="card-img" loading="lazy" decoding="async" alt="' +
+              esc(p.alt || p.title) + '" src="' + esc(photoURL(p.src)) + '">'
+            : "") +
           (p.wm ? "" : '<span class="wm-overlay" aria-hidden="true"></span>') +
         "</div>" +
         '<div class="card-body">' +
@@ -508,30 +516,26 @@
         "</div>";
 
       if (p.src) {
-        const img = new Image();
-        img.alt = p.alt || p.title;
-        img.decoding = "async";
-        const fitMedia = () => {
-          if (p.ar || !img.naturalWidth) return;
-          const box = card.querySelector(".card-media");
-          if (!box || card.classList.contains("is-feat")) return;
-          box.style.setProperty("--ar", img.naturalWidth + " / " + img.naturalHeight);
-          box.classList.add("has-ratio");
-        };
+        const img = $("img", card);
 
-        const swapIn = () => {
-          // the grid may have re-rendered while this was loading
-          if (!card.isConnected) return;
-          const media = $(".card-media", card);
-          if (!media || $("img", media)) return;
-          const ph = $(".ph", media);
+        // The browser decides WHEN to fetch; this just tidies up afterwards:
+        // take the real aspect ratio off the loaded file (unless the entry
+        // already carries one) and drop the placeholder behind it.
+        const settle = () => {
+          if (!card.isConnected || !img.naturalWidth) return;
+          if (!p.ar && !card.classList.contains("is-feat")) {
+            const box = $(".card-media", card);
+            if (box) {
+              box.style.setProperty("--ar", img.naturalWidth + " / " + img.naturalHeight);
+              box.classList.add("has-ratio");
+            }
+          }
+          const ph = $(".ph", card);
           if (ph) ph.remove();
-          media.appendChild(img);
         };
 
-        img.addEventListener("load", swapIn);          // listener BEFORE src
-        img.src = photoURL(p.src);
-        if (img.complete && img.naturalWidth) swapIn(); // already cached
+        img.addEventListener("load", settle);
+        if (img.complete && img.naturalWidth) settle();  // already cached
       }
 
       card.addEventListener("click", () => openLightbox(i));

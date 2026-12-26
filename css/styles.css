@@ -311,7 +311,8 @@ h1,h2,h3,h4{ font-family:var(--font-display); font-weight:700; line-height:1.08;
 .card-media{ position:relative; overflow:hidden; background:var(--bg-2); aspect-ratio:3/2; }
 .card-media.has-ratio{ aspect-ratio:var(--ar); }
 .card.is-feat .card-media{ aspect-ratio:3/4; }
-.card-media img{ width:100%; height:100%; object-fit:cover; transition:transform .75s var(--ease-out); }
+.card-media img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
+  transition:transform .75s var(--ease-out); }
 .card:hover .card-media img{ transform:scale(1.06); }
 
 .ph{
