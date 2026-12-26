@@ -507,13 +507,19 @@
             : "") +
           (p.wm ? "" : '<span class="wm-overlay" aria-hidden="true"></span>') +
         "</div>" +
-        '<div class="card-body">' +
-          '<span class="card-title">' + esc(p.title) + "</span>" +
-          '<span class="card-meta">' +
-            ((p.loc || p.track) ? "<span>" + esc(p.loc || p.track) + "</span>" : "") +
-            (p.year ? "<span><i>" + esc(p.year) + "</i></span>" : "") +
-          "</span>" +
-        "</div>";
+        // Titles are deliberately NOT shown: Adam asked for the photos to carry
+        // no names, Dec 2026. They are still in the photo data, because the
+        // admin centre lists photos by title and the alt text above needs one.
+        // Without a location or a year there is nothing left to put here, so
+        // the body is dropped rather than left as an empty padded strip.
+        (((p.loc || p.track) || p.year)
+          ? '<div class="card-body">' +
+              '<span class="card-meta">' +
+                ((p.loc || p.track) ? "<span>" + esc(p.loc || p.track) + "</span>" : "") +
+                (p.year ? "<span><i>" + esc(p.year) + "</i></span>" : "") +
+              "</span>" +
+            "</div>"
+          : "");
 
       if (p.src) {
         const img = $("img", card);
@@ -577,7 +583,6 @@
 
     $("#lbIndex").textContent = lbIdx + 1;
     $("#lbTotal").textContent = visible.length;
-    $("#lbTitle").textContent = p.title;
     $("#lbLoc").textContent   = [p.loc || p.track, p.year].filter(Boolean).join(" · ");
 
     const fig = $("#lbFigure");
@@ -587,8 +592,7 @@
     fig.classList.toggle("has-wm-overlay", !p.wm);
     fig.innerHTML =
       '<div class="lb-ph">' +
-        '<span class="ph-title">' + esc(p.title) + "</span>" +
-        '<span class="ph-note">' + esc(p.src) + "</span>" +
+        '<span class="ph-note">' + esc(p.src.replace(/^images\//, "")) + "</span>" +
       "</div>";
 
     if (p.src) {
