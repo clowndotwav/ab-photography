@@ -717,26 +717,33 @@
 
     if (!ok) return;
 
-    // No backend on a static site — this opens the visitor's mail client with
-    // everything pre-filled. To collect submissions properly, see README §6.
-    const d = new FormData(form);
-    const body = [
-      "Name: "  + d.get("name"),
-      "Email: " + d.get("email"),
-      "Type: "  + d.get("type"),
-      "Date: "  + (d.get("date") || "not set"),
-      "",
-      d.get("message")
-    ].join("\n");
-
-    window.location.href = "mailto:hello@abphotography.com.au"
-      + "?subject=" + encodeURIComponent("Shoot enquiry — " + d.get("type"))
-      + "&body=" + encodeURIComponent(body);
-
+    // Posted to Netlify Forms, which stores the submission and emails it on.
+    // Sending it over fetch() rather than letting the browser navigate keeps
+    // the visitor on the page — no mail app, no Netlify thank-you screen.
+    // The form is detected at deploy time from the data-netlify attribute in
+    // index.html; the hidden form-name field is what identifies it here.
     const status = $("#formStatus");
-    status.textContent = "Opening your email app with the enquiry ready to send. If nothing happens, call 0451 328 542.";
+    const btn = $(".btn-primary", form);
+
+    status.textContent = "Sending your enquiry\u2026";
     status.classList.add("is-on");
-    form.reset();
+    if (btn) btn.disabled = true;
+
+    fetch("/", {
+      method: "POST",
+      headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      body: new URLSearchParams(new FormData(form)).toString()
+    })
+      .then(r => {
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        status.textContent = "Thanks \u2014 your enquiry is in. I'll come back to you with availability and a quote.";
+        form.reset();
+      })
+      .catch(() => {
+        // Never leave the visitor thinking it sent when it didn't.
+        status.textContent = "Sorry \u2014 that didn't send. Please email hello@abphotography.com.au directly.";
+      })
+      .finally(() => { if (btn) btn.disabled = false; });
   });
 
   $$(".field input, .field textarea").forEach(el =>

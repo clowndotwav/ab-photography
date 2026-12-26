@@ -192,7 +192,15 @@
       </div>
     </div>
 
-    <form class="form reveal" id="contactForm" novalidate>
+    <!-- Netlify Forms: the name + data-netlify attributes make Netlify detect this
+         form at deploy time and collect real submissions. The hidden form-name
+         field is what identifies it when js/app.js posts the form over fetch().
+         bot-field is a honeypot: humans never see it, bots fill it in and are
+         silently dropped. Renaming the form here means renaming it in both. -->
+    <form class="form reveal" id="contactForm" name="enquiry" method="POST"
+          data-netlify="true" netlify-honeypot="bot-field" novalidate>
+      <input type="hidden" name="form-name" value="enquiry">
+      <p hidden><label>Leave this field empty <input name="bot-field"></label></p>
       <div class="form-row">
         <div class="field">
           <label for="fName">Your name</label>

@@ -94,21 +94,26 @@ Tabs and chips are defined in `TABS` at the bottom of the same file. Each tab's
 
 ---
 
-## 4. Making the contact form collect enquiries
+## 4. Where enquiries go
 
-As written, the form validates then opens the visitor's email app with
-everything pre-filled. Works everywhere, costs nothing, but some people have no
-mail client set up.
+The form uses **Netlify Forms** (free and unlimited on the credit-based plans).
+It used to open the visitor's mail app with a pre-filled draft, which lost any
+enquiry from someone with no mail client set up — a phone, a work machine.
 
-To collect submissions properly (free tier is plenty):
+How it hangs together, three pieces that must agree:
 
-1. Sign up at **formspree.io**, create a form, copy the endpoint URL
-2. In `index.html`:
-   ```html
-   <form class="form reveal" id="contactForm" action="https://formspree.io/f/YOURID" method="POST">
-   ```
-3. In `js/app.js`, replace the `window.location.href = "mailto:…"` block with
-   `form.submit();`
+1. `index.html` — the form carries `name="enquiry"`, `data-netlify="true"` and
+   `netlify-honeypot="bot-field"`, plus a hidden `form-name` field and the
+   honeypot itself. Netlify scans the deployed HTML at build time to find it.
+2. `js/app.js` — posts the form with `fetch()` instead of navigating, so the
+   visitor stays on the page and sees the status line. On failure it says so
+   and points at the email address rather than pretending it sent.
+3. **Netlify → Project → Forms → Form notifications** — the email alert to
+   `hello@abphotography.com.au`. Without it the submissions are still captured
+   and visible in the dashboard, but nothing arrives in the inbox.
+
+Rename the form and you must change it in all three. Submissions don't trigger
+a rebuild, so they don't consume deploy credits.
 
 ---
 
