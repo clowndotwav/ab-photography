@@ -503,7 +503,7 @@
           // every photo on it at once (Motorsport was 118 files, 42MB).
           (p.src
             ? '<img class="card-img" loading="lazy" decoding="async" alt="' +
-              esc(p.alt || p.title) + '" src="' + esc(photoURL(p.src)) + '">'
+              esc(p.alt || p.title) + '" src="' + esc(photoURL(p.thumb || p.src)) + '">'
             : "") +
           (p.wm ? "" : '<span class="wm-overlay" aria-hidden="true"></span>') +
         "</div>" +
