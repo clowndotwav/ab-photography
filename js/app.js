@@ -729,7 +729,7 @@
       d.get("message")
     ].join("\n");
 
-    window.location.href = "mailto:djadambridge@gmail.com"
+    window.location.href = "mailto:hello@abphotography.com.au"
       + "?subject=" + encodeURIComponent("Shoot enquiry — " + d.get("type"))
       + "&body=" + encodeURIComponent(body);
 

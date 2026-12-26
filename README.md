@@ -25,13 +25,12 @@ Don't publish it as-is.
 | The whole About bio | `index.html` → About section |
 | Camera bodies and lenses | `index.html` → the `kit` list (now says "Confirm before launch") |
 | Every photo title, location, year and EXIF except the safety car | `data/gallery.js` |
-| `hello@abphotography.com.au` | doesn't exist yet — see below |
 | The three Services descriptions | `index.html` → Services section |
 
-**The email is the live blocker.** `hello@abphotography.com.au` only works once
-the domain is registered *and* forwarding is switched on (DEPLOY.md covers it).
-If the site goes up before that, swap it for Adam's current address — it appears
-in `index.html` three times and `js/app.js` once.
+**The contact address is `hello@abphotography.com.au`** — live on Google
+Workspace since 26 Dec 2026. It appears in `index.html` three times and
+`js/app.js` once; change all four together or the contact form will send
+enquiries somewhere nobody reads.
 
 ---
 
